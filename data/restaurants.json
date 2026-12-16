@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:32:49Z",
+ "generated": "2026-12-16T18:44:22Z",
  "menu_date": "středa 16. 12. 2026",
  "count": 211,
  "restaurants": [
@@ -2014,10 +2014,6 @@
     {
      "text": "M1 Veggie - PHO TRON DAU",
      "price": "199 Kč"
-    },
-    {
-     "text": "M2 - BEEF MASSAMAN CURRY",
-     "price": "209 Kč"
     }
    ],
    "menu_status": "scraped",
