@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T14:56:54Z",
- "menu_date": "čtvrtek 17. 12. 2026",
+ "generated": "2026-12-18T14:47:10Z",
+ "menu_date": "pátek 18. 12. 2026",
  "count": 211,
  "restaurants": [
   {
@@ -2006,17 +2006,8 @@
    "lat": 50.0804166,
    "lng": 14.4542752,
    "url": "https://chilliandlime.choiceqr.com/section:poledni-menu",
-   "menu": [
-    {
-     "text": "M1 - PHO TRON GA",
-     "price": "199 Kč"
-    },
-    {
-     "text": "M1 Veggie - PHO TRON DAU",
-     "price": "199 Kč"
-    }
-   ],
-   "menu_status": "scraped",
+   "menu": [],
+   "menu_status": "link",
    "menu_url": "https://chilliandlime.choiceqr.com/section:poledni-menu",
    "platform": "choiceqr",
    "source": "web",
